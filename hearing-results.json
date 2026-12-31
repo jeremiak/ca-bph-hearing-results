@@ -558984,6 +558984,4746 @@
     "result": "Waive 3 yr"
   },
   {
+    "name": "ALONZO, GONZALO",
+    "cdc": "AA2761",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ALVAREZ, GERARDO",
+    "cdc": "AU8453",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "BEN-BINYAMIN, ELI’EZER, RE’UEL",
+    "cdc": "F93069",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BISHOP, JORDAN, MARLON",
+    "cdc": "BA1896",
+    "in-person": "Yes",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CAVALIER, ROBERT, THOMAS",
+    "cdc": "E98747",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 10 yr"
+  },
+  {
+    "name": "DARNELL, ROGER, DALE",
+    "cdc": "T06200",
+    "in-person": "Yes",
+    "commitment-county": "Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "DAVIS, CHARLES, BERNARD",
+    "cdc": "F72396",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "ESQUIVEL, RICARDO, ANTONIO",
+    "cdc": "AL8246",
+    "in-person": "No",
+    "commitment-county": "Kern,Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "FOSTER, EUGENE, J",
+    "cdc": "G59176",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "GARCIA, ARMANDO, BARAJAS",
+    "cdc": "V97436",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "GARCIA, DANIEL",
+    "cdc": "BW9431",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "GARCIA, LEONARDO, XAVIER",
+    "cdc": "G66150",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "GONZALEZ, JOSE, LUIS",
+    "cdc": "BJ7195",
+    "in-person": "No",
+    "commitment-county": "Tulare",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GRAY, KENDRICK",
+    "cdc": "AN4023",
+    "in-person": "No",
+    "commitment-county": "Sacramento,Amador,San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "GUARDIA, JOSEPH",
+    "cdc": "G10466",
+    "in-person": "No",
+    "commitment-county": "Madera,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HAM, BILL, KEVIN",
+    "cdc": "D22143",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HARMAN, NEAL, ANTHONY",
+    "cdc": "V70583",
+    "in-person": "No",
+    "commitment-county": "Ventura,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HERNANDEZ, DARWIN",
+    "cdc": "G06289",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "HERNANDEZ, MANUEL",
+    "cdc": "F83116",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "HULL, DOMINIQUE, DUPREE",
+    "cdc": "AP9426",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "KISHOR, CHANDRA",
+    "cdc": "P67145",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "LABUEN, RUBEN, CASTRO",
+    "cdc": "D47253",
+    "in-person": "Yes",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Grant"
+  },
+  {
+    "name": "LAWSON, WILBUR, LAWTRON",
+    "cdc": "F66049",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "LOZA, RICHARD, MICHAEL",
+    "cdc": "V21072",
+    "in-person": "No",
+    "commitment-county": "San Bernardino,Kings,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MARTELLI, VICTOR, NICHOLAS",
+    "cdc": "D01266",
+    "in-person": "No",
+    "commitment-county": "San Bernardino,San Luis Obispo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MCGOWAN, WILLIE, CLARENCE",
+    "cdc": "K44215",
+    "in-person": "Yes",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MONTIEL, CARLOS, HUGO",
+    "cdc": "BB8025",
+    "in-person": "No",
+    "commitment-county": "Napa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "MOORE, MARCUS, ANTHONY",
+    "cdc": "V53484",
+    "in-person": "Yes",
+    "commitment-county": "San Francisco",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "MORA, TIMOTHY, CRAIG",
+    "cdc": "K28398",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "MULLENS, JERRY",
+    "cdc": "G06229",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MWASI, KING, TARISHI",
+    "cdc": "T02518",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MYERS, JOHN, HENRY",
+    "cdc": "C66376",
+    "in-person": "Yes",
+    "commitment-county": "Ventura",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "NGAU, MOALA, TOFAVAHA",
+    "cdc": "D14046",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "NUNEZ, JORGE",
+    "cdc": "G49757",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "OLMOS, GERARDO",
+    "cdc": "G40404",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "ORTIZ, JOSE, BALTAZAR",
+    "cdc": "T58897",
+    "in-person": "No",
+    "commitment-county": "Kings,San Benito",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "PADILLA, FRANK",
+    "cdc": "BL2150",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "PIEDRASANTA, GUSTAVO, ADOLFO",
+    "cdc": "J94546",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "POWELL, CORNELIUS",
+    "cdc": "J13745",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "RACZ, JOHN",
+    "cdc": "F88193",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROCCA, DAMIAN, JON",
+    "cdc": "F22419",
+    "in-person": "Yes",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROJAS, FRANK, RICHARD",
+    "cdc": "P89612",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "SCOTT, TIANTE, DION",
+    "cdc": "F53452",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "SILVA, MASCITI, JOSE",
+    "cdc": "D83730",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "STEWART, CHRISTOPHER, A",
+    "cdc": "J98422",
+    "in-person": "No",
+    "commitment-county": "Sacramento,Tehama",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Deny 1 yr"
+  },
+  {
+    "name": "THOMAS, JAMES, DEREK",
+    "cdc": "E18879",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "VARGAS, CARLOS, HERNANDEZ",
+    "cdc": "AB4152",
+    "in-person": "No",
+    "commitment-county": "Monterey,Butte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "VELASQUEZ, OSBALDO",
+    "cdc": "F81250",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Lassen,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "VIGIL, JUAN, CARLOS",
+    "cdc": "T07646",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "WEATHERFORD, JEFFERY, LYNN",
+    "cdc": "H27589",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "WILLIAMS, JAMES, TYLER",
+    "cdc": "T79182",
+    "in-person": "No",
+    "commitment-county": "Shasta",
+    "gov-code": "",
+    "scheduled-date": "2026-11-03",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "AGUILAR, ELVIN, OMAR",
+    "cdc": "G65547",
+    "in-person": "No",
+    "commitment-county": "Santa Cruz",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "ALEXANDER, AVERIAL",
+    "cdc": "F42195",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "AMBERS, CALVIN",
+    "cdc": "J29540",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "ARCHANGEL, JUAN, A",
+    "cdc": "E26977",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles,San Francisco",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "BARAJAS, CARLOS, ARTURO",
+    "cdc": "F81154",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BENNETT, ALONDRO, D",
+    "cdc": "H37495",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "BRODERICK, MICHAEL, LOUIS",
+    "cdc": "AC6498",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BROWN, GEOFFREY, THOMAS",
+    "cdc": "P73616",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "CARTER, DANIEL, AYDLETT",
+    "cdc": "T86625",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "CASTANEDA, DAVID, NICOLAS",
+    "cdc": "AF3088",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "CONDRY, DAVID, LEROY",
+    "cdc": "J59996",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "COOPER, GARY, LEWIS",
+    "cdc": "J12294",
+    "in-person": "No",
+    "commitment-county": "Glenn",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Deny 1 yr"
+  },
+  {
+    "name": "DAVIS, ROBERT, EDWARD",
+    "cdc": "AP5301",
+    "in-person": "No",
+    "commitment-county": "Sacramento,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 7 yr"
+  },
+  {
+    "name": "DELREAL, MIGUEL",
+    "cdc": "AP9912",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "EVANS, CARNELL",
+    "cdc": "K47118",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "GALLEGOS, LOUIS, HERRERA",
+    "cdc": "P23205",
+    "in-person": "No",
+    "commitment-county": "Tulare",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "HARRING, DAVID, LEE, JR.",
+    "cdc": "P07227",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HEADSPETH, CALVIN",
+    "cdc": "J93824",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HERNANDEZ, CESAR, NOEL",
+    "cdc": "F71763",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "JENNINGS, THOMAS",
+    "cdc": "AL3271",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "JIMENEZ, ANDREW, ARTURO",
+    "cdc": "BP8077",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "KEEL, JOSEPH",
+    "cdc": "P96626",
+    "in-person": "No",
+    "commitment-county": "San Francisco",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "KEITH, LAVELLE, JAMES",
+    "cdc": "B61373",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "KELLY, RUSSELL, J",
+    "cdc": "K50742",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "LAGUER, GEORGE, ANTHONY",
+    "cdc": "F28681",
+    "in-person": "No",
+    "commitment-county": "Del Norte,Los Angeles,Kern,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "LONG, RAYMOND, LEON",
+    "cdc": "D06864",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "LOPEZ, ENRIQUE, JR.",
+    "cdc": "BP1843",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Reconsideration",
+    "result": "Grant"
+  },
+  {
+    "name": "LOPEZ, JOSE, FERNANDEZ",
+    "cdc": "G02060",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "LUCIOUS, MANUEL",
+    "cdc": "B91839",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "MALDONADO, BILLY, RAY SHANEE",
+    "cdc": "V30034",
+    "in-person": "No",
+    "commitment-county": "Sonoma",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MARTIN, SEARCHING BEAR, MOLOKAI",
+    "cdc": "T99147",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "MARTINEZ, EDDIE, FELIX",
+    "cdc": "P76399",
+    "in-person": "No",
+    "commitment-county": "Orange,Lassen",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "MCCLOUD, RICKY, JAY",
+    "cdc": "AB6664",
+    "in-person": "No",
+    "commitment-county": "Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MELARA, OSKAR, ANTHONY",
+    "cdc": "BG1574",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "MENDOZA, SALVADOR",
+    "cdc": "AE8986",
+    "in-person": "No",
+    "commitment-county": "Kern,Tulare",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "NAVARRETE, DANIEL, CORONA",
+    "cdc": "T50756",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "ORTIZ, HECTOR",
+    "cdc": "D15888",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "OWENS, RODNEY",
+    "cdc": "J13699",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Tuolumne",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "PALMIANO, ROGER, REYES",
+    "cdc": "G37834",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "PELAYO, MARTIN",
+    "cdc": "G65120",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 5 yr"
+  },
+  {
+    "name": "PEREZ, JOSEPH, EDWARD, JR",
+    "cdc": "K88326",
+    "in-person": "No",
+    "commitment-county": "Fresno,Monterey,San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "PHAN, BRUCE, HUY",
+    "cdc": "V79124",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "PRUDENTE, JOSE, LUIS",
+    "cdc": "P64584",
+    "in-person": "Yes",
+    "commitment-county": "Santa Barbara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "QUEZADA, MICHAEL, ANTHONY",
+    "cdc": "H71827",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "RAMAZZINI, NATHAN, JOSHUA",
+    "cdc": "P04587",
+    "in-person": "No",
+    "commitment-county": "Colusa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "RAMIREZ, OMAR, ORLANDO",
+    "cdc": "F72217",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "RIDER, VANCE, LARCELL",
+    "cdc": "T44920",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "ROBINSON, JACKIE",
+    "cdc": "B92062",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "RODRIGUEZ, ALEXIS, ALEJANDRO",
+    "cdc": "AV4942",
+    "in-person": "No",
+    "commitment-county": "Imperial,Santa Cruz",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "RODRIGUEZ, ERIC",
+    "cdc": "AM9067",
+    "in-person": "No",
+    "commitment-county": "Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "ROSE, ADONIS, KEON",
+    "cdc": "V10419",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SALAS, ESTEVAN",
+    "cdc": "AS3102",
+    "in-person": "No",
+    "commitment-county": "Madera",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "SANCHEZ, WENSY",
+    "cdc": "AS4941",
+    "in-person": "No",
+    "commitment-county": "Santa Cruz",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "SCOTT, MILTON, BRUCE",
+    "cdc": "G49815",
+    "in-person": "No",
+    "commitment-county": "Contra Costa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "SERNA, JAMES, CHRISTIAN",
+    "cdc": "AA9809",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SHRECKENGOSH, JAMES",
+    "cdc": "BR3377",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "SIMON, JAQUAN, DEION",
+    "cdc": "T94935",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "TAFOLLA, GUSTAVO, GONZALES",
+    "cdc": "G23642",
+    "in-person": "No",
+    "commitment-county": "Butte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "TANNER, FREDERICK",
+    "cdc": "AT8271",
+    "in-person": "Yes",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "TORRES, GENARO",
+    "cdc": "AK8312",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "VALENCIA, JOSE, JAIME",
+    "cdc": "AT6726",
+    "in-person": "No",
+    "commitment-county": "Kern,Amador,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "VEAL, STEVEN, ALFONSO",
+    "cdc": "P95778",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "VILLANUEVA-SAMANO, GENARO",
+    "cdc": "D30762",
+    "in-person": "No",
+    "commitment-county": "San Diego,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "WILLEFORD, LEN, RAY",
+    "cdc": "H53553",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-04",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ALEMAN, MARIO, ROBERTO",
+    "cdc": "T52334",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "ARMENDARIZ, ERIC",
+    "cdc": "G46624",
+    "in-person": "No",
+    "commitment-county": "Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "BAKER, JOHN, MICHAEL",
+    "cdc": "AJ1009",
+    "in-person": "No",
+    "commitment-county": "Butte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BARBOZA, DEREK",
+    "cdc": "J73363",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "BARRIOS, DANIEL",
+    "cdc": "D42609",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BECERRA, VICTOR, MANUEL",
+    "cdc": "K09324",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BELL, DEMONDRA, MARCITUS",
+    "cdc": "E10894",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 11 mo"
+  },
+  {
+    "name": "BENITEZ, VLADIMIR",
+    "cdc": "G14454",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "BRUSITER, STEVEN, TERRELL",
+    "cdc": "J93867",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BRYANT, AUBREY, JOHN",
+    "cdc": "P82789",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "BURTON, DEMARIO",
+    "cdc": "AD5220",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CHAVEZ, RUDY, JUNIOR",
+    "cdc": "B92487",
+    "in-person": "No",
+    "commitment-county": "Santa Clara,San Joaquin,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 5 yr"
+  },
+  {
+    "name": "CHOICE, BRIAN, KEITH",
+    "cdc": "D55693",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "CLEMENTS, CHARLES, CRAIG",
+    "cdc": "AK7041",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CONNOLLY, MICHAEL, JOSEPH",
+    "cdc": "P52999",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "COOPER, SEGIERAY, EMANUEL",
+    "cdc": "AF6733",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "CROSBY, MARVIN",
+    "cdc": "B24611",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "DENNISON, FAUSTINO, ANTHONY",
+    "cdc": "K65989",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ENGLEMAN, BERNARD",
+    "cdc": "P46953",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "ESPINOZA, JESUS",
+    "cdc": "P68850",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "FLORES, ARISTIDEZ",
+    "cdc": "G00646",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "GAMELL, GEREMY, ALLEN",
+    "cdc": "V84346",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "GARRETT, DONYA, DESHAWN",
+    "cdc": "K19683",
+    "in-person": "No",
+    "commitment-county": "Kern,Monterey,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 5 yr"
+  },
+  {
+    "name": "GASSOWAY, JEFFREY",
+    "cdc": "C27849",
+    "in-person": "No",
+    "commitment-county": "San Joaquin,San Luis Obispo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GONZALEZ, CARLOS, MIRAMON",
+    "cdc": "B16379",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HAMILTON, EDDIE, JAMES, JR",
+    "cdc": "AM8122",
+    "in-person": "No",
+    "commitment-county": "Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HARRISON, JOHN, DEREL",
+    "cdc": "K98397",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Sacramento,San Luis Obispo,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HERNANDEZ, ERIC",
+    "cdc": "BJ4749",
+    "in-person": "No",
+    "commitment-county": "Amador",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HORTON, THOMAS, LEE",
+    "cdc": "F31615",
+    "in-person": "No",
+    "commitment-county": "Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 5 yr"
+  },
+  {
+    "name": "HUERTA, ANTONIO",
+    "cdc": "AE9703",
+    "in-person": "No",
+    "commitment-county": "Tulare",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "HUNTSINGER, BRANDSHA, LAMAR",
+    "cdc": "K12477",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "JAMES, STEVEN, ROYCE",
+    "cdc": "C90840",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "JENKINS, EDWARD",
+    "cdc": "E60350",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "JOHNSON, CARELL, CURTIS",
+    "cdc": "G14749",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "JOHNSON, RICHARD, DAVID",
+    "cdc": "AE9263",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "JOSEPH, DONALD, EUGENE",
+    "cdc": "K92613",
+    "in-person": "Yes",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "KARIM, SHONTA, JOWARN",
+    "cdc": "H52853",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "KNOX, RICKY, J",
+    "cdc": "B78632",
+    "in-person": "No",
+    "commitment-county": "San Joaquin,San Francisco",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "LABRA, REY, MORALES",
+    "cdc": "F52760",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "LEMON, JIMMY, GARLAND",
+    "cdc": "F68173",
+    "in-person": "No",
+    "commitment-county": "Shasta",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "LEON, CHRISTIAN",
+    "cdc": "F05482",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "LUJAN, RALPH",
+    "cdc": "F45589",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "MACHARIQUE, ELIZARDO, ANTHONY",
+    "cdc": "T64470",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 5 yr"
+  },
+  {
+    "name": "MARTIR, CARLOS, MANUEL",
+    "cdc": "F87566",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "MONTES, JUAN, CARLOS",
+    "cdc": "BI6529",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MORALES, ALEX, ESCOBEDO",
+    "cdc": "K29703",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "MORGA, AUGUSTINE, REYES",
+    "cdc": "V56245",
+    "in-person": "No",
+    "commitment-county": "Tehama",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MORGAN, SHAWN, ROBERT",
+    "cdc": "V90617",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "NICHOLSON, KAHZELL",
+    "cdc": "BM4528",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "PEREZ, DANIEL",
+    "cdc": "G28389",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "PINEDA, GEORGE",
+    "cdc": "AN2466",
+    "in-person": "No",
+    "commitment-county": "Kern,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "PRICE, STEVEN",
+    "cdc": "D78034",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "QUIROZ, MARK, ROBERT",
+    "cdc": "C50887",
+    "in-person": "No",
+    "commitment-county": "Del Norte,Los Angeles,Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "QUIROZ, SERGIO",
+    "cdc": "V38393",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "RAMOS, MANUEL",
+    "cdc": "D85611",
+    "in-person": "No",
+    "commitment-county": "Madera,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "REEVES, RICHARD, ALLEN",
+    "cdc": "K54806",
+    "in-person": "No",
+    "commitment-county": "Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ROGERS, ROBERT, WAYNE",
+    "cdc": "E15625",
+    "in-person": "No",
+    "commitment-county": "Santa Cruz",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ROMO, DANIEL",
+    "cdc": "F75287",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "SANDERS, RICKY",
+    "cdc": "T46113",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "SHAW, SHAWN, EDMAN",
+    "cdc": "V99344",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "SIMON, ARTHUR, JAMES",
+    "cdc": "T60320",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "SMITH, KENNETH, WAYNE",
+    "cdc": "P08842",
+    "in-person": "No",
+    "commitment-county": "Stanislaus",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "SWEIGART, DARRELL, A",
+    "cdc": "B90590",
+    "in-person": "No",
+    "commitment-county": "Sacramento,San Francisco",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "TRUJILLO, MICHAEL, DWAYNE",
+    "cdc": "F32913",
+    "in-person": "No",
+    "commitment-county": "Mono",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "VASQUEZ, WILMAR",
+    "cdc": "BI5275",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "WALLACE, BRANDON",
+    "cdc": "BB7082",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 7 yr"
+  },
+  {
+    "name": "WALTER, GEORGE, PAUL",
+    "cdc": "K39780",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "ZAMORA, PETER, DIAZ, III",
+    "cdc": "AT7268",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-05",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "BALZARINI, ST MICHAEL, DENNIS",
+    "cdc": "B78150",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BELL, STANLEY",
+    "cdc": "G25033",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "BELLACK, JOSEPH",
+    "cdc": "H66807",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BERRIOS, RAYMOND, ANTHONY",
+    "cdc": "P03843",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "BISHOP, JORDAN, MARLON",
+    "cdc": "BA1896",
+    "in-person": "Yes",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BLISS, RICHARD, WARREN",
+    "cdc": "K46957",
+    "in-person": "No",
+    "commitment-county": "Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BROWN, BRANDON, LAMAR",
+    "cdc": "AH0529",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 5 yr"
+  },
+  {
+    "name": "BUENO, JESSE",
+    "cdc": "T72767",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "CHEA, BUNTHEOUN",
+    "cdc": "H99237",
+    "in-person": "No",
+    "commitment-county": "Placer",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "CRENSHAW, ALLEN, KEITH",
+    "cdc": "P90505",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "EVANS, ROBERT, CHARLES",
+    "cdc": "H72044",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "FERNANDEZ, JESSE, RAUL",
+    "cdc": "V36619",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "FOX, RICHARD, DUANE",
+    "cdc": "E43959",
+    "in-person": "No",
+    "commitment-county": "Placer",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "FRAMPTON, DWAYNE",
+    "cdc": "T12019",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "FURR, JAMES, ANTHONY",
+    "cdc": "D75737",
+    "in-person": "No",
+    "commitment-county": "Yuba",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "GASCA, GILBERT, JOSEPH",
+    "cdc": "AP1633",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "GOODWIN, DARIUS, LAMONT",
+    "cdc": "K50283",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "GRAY, ROBERT",
+    "cdc": "G12048",
+    "in-person": "No",
+    "commitment-county": "Alameda,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "GUERRA, ROBERT",
+    "cdc": "F94859",
+    "in-person": "No",
+    "commitment-county": "Tulare",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "HALL, JOHNNY, LEE",
+    "cdc": "C94743",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "JORDAN, HENRY, CHARLES",
+    "cdc": "P53796",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "LO, CAMDEN",
+    "cdc": "BL2686",
+    "in-person": "No",
+    "commitment-county": "Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "LOPEZ, ALBERT, ADRIAN",
+    "cdc": "D00645",
+    "in-person": "No",
+    "commitment-county": "Alameda,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Deny 1 yr"
+  },
+  {
+    "name": "LUJAN, RALPH",
+    "cdc": "F45589",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MORAN, ANTONIO, JOSE",
+    "cdc": "P88559",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "RODRIGUEZ, LUIS",
+    "cdc": "T47577",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SASSER, FRED, A",
+    "cdc": "C45405",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "SPEARS, JOHN, LOUIS",
+    "cdc": "T97911",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "TOSCANO, CESAR",
+    "cdc": "AK9568",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "URIBE, MARCO, ANTONIO",
+    "cdc": "G19094",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "VALENCIA, JOSE",
+    "cdc": "P12462",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "VALENCIA, JOSE, CAMILO",
+    "cdc": "K88144",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Rescission",
+    "result": "Rescind  yr"
+  },
+  {
+    "name": "VELASQUEZ, EDWIN, F",
+    "cdc": "AU5401",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "WAITES, ORLANDO, MONTRELL",
+    "cdc": "T46396",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "WRIGHT, LAMONT, FLOYD",
+    "cdc": "P57977",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ZUBIATE, JAVIER, ALEX",
+    "cdc": "J83189",
+    "in-person": "No",
+    "commitment-county": "Sonoma",
+    "gov-code": "",
+    "scheduled-date": "2026-11-06",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "RODRIGUEZ, JOSEPH, ARTHUR",
+    "cdc": "K66400",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-10",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "BAGNER, ERROL",
+    "cdc": "T50212",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BARRIES, JOSHUA, ADAM",
+    "cdc": "V84565",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "BERARDI, GEORGE, HENRY",
+    "cdc": "AB8407",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "BOBADILLA, ANTHONY, IVAN",
+    "cdc": "AL5413",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "BROWN, WILLIAM, NATHANIEL",
+    "cdc": "B65042",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "CAMPOVERDE, ANTONIO, MURILLO",
+    "cdc": "P32187",
+    "in-person": "Yes",
+    "commitment-county": "San Luis Obispo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "CARRILLO, CARLOS, J",
+    "cdc": "V66237",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "CARTLIDGE, WILLIAM, DESHAWN",
+    "cdc": "AE7604",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "CASTILLO, CARLOS, ERNESTO",
+    "cdc": "F17845",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "CASTLEMAN, TONY, ALLEN",
+    "cdc": "D30108",
+    "in-person": "No",
+    "commitment-county": "San Diego,San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CELIS, VICTOR, MANUEL, JR.",
+    "cdc": "T75811",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "CERVANTES, MARIO",
+    "cdc": "T49422",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "CLEMENTS, CHARLES, CRAIG",
+    "cdc": "AK7041",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "CONTRERAS, JUAN, MANUEL",
+    "cdc": "G57632",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "DITTO, DAVID, PATRICK",
+    "cdc": "AM0368",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "DUGGER, PHILIP, GRAHAM",
+    "cdc": "E18131",
+    "in-person": "No",
+    "commitment-county": "Orange,Sacramento,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "ESPINOZA, ROBERT, PHILLIP",
+    "cdc": "V53688",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "FARQUHAR, DALE, CHRISTOPHER",
+    "cdc": "AE6643",
+    "in-person": "No",
+    "commitment-county": "Kings,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "FERREIRA, HILARIO, GARCIA",
+    "cdc": "AK3750",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GARCIA, ALFREDO, ALANIS",
+    "cdc": "AV8281",
+    "in-person": "No",
+    "commitment-county": "Santa Cruz",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 5 yr"
+  },
+  {
+    "name": "GARCIA, JOSE, L",
+    "cdc": "AH0614",
+    "in-person": "No",
+    "commitment-county": "San Diego,Tuolumne",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "GLASS, BRUCE, OWENS",
+    "cdc": "BD5972",
+    "in-person": "No",
+    "commitment-county": "Humboldt",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "GORDON, RONALD, WAYNE",
+    "cdc": "H76190",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "GREEN, CEDRIC, TYRONE",
+    "cdc": "K93505",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "GRIMES, DONNIS, JAMES",
+    "cdc": "AY5667",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HERNANDEZ, DAVID",
+    "cdc": "T07660",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "HERNANDEZ, ELIEZER, APONTE",
+    "cdc": "F55349",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "JEWETT, TRAVIS",
+    "cdc": "D10801",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "KEY, MICHAEL, JR.",
+    "cdc": "T77526",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "KWON, STEVEN, HYUN",
+    "cdc": "AD1477",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "LANDAVERDE, MOISES",
+    "cdc": "T40083",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "LEMOND, WENDELL, PATRICK",
+    "cdc": "AD0238",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 11 mo"
+  },
+  {
+    "name": "LEWIS, FABIAN, RAY",
+    "cdc": "K48884",
+    "in-person": "No",
+    "commitment-county": "Sacramento,San Joaquin,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "LOWE, MARK, MCCAIN",
+    "cdc": "F18836",
+    "in-person": "No",
+    "commitment-county": "Contra Costa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "LUGO, KEITH, ROBERT",
+    "cdc": "E91649",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "LUNA, JUAN",
+    "cdc": "AS9261",
+    "in-person": "No",
+    "commitment-county": "Contra Costa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "LYNCH, JAMES, DENNIS",
+    "cdc": "K52257",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Rescission",
+    "result": "No Good Cause"
+  },
+  {
+    "name": "MALLOY, DISHUNTA, KENYATTA",
+    "cdc": "V31659",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MOSES, EDGAR, ALLIN",
+    "cdc": "K63470",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MOSLEY, JAMES, W",
+    "cdc": "D81811",
+    "in-person": "No",
+    "commitment-county": "San Diego,Sacramento,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "OSEGUEDA, MAX, STUART",
+    "cdc": "AG4333",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "PASTOR, MARCO, A",
+    "cdc": "BH8200",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "RAMIREZ, GABRIEL",
+    "cdc": "C70702",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "ROMERO, HUMBERTO, LOPEZ",
+    "cdc": "F99823",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROSSEL, DANIEL, JAMES",
+    "cdc": "AM6905",
+    "in-person": "No",
+    "commitment-county": "Kings,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "RUIZ, RAMIRO, ROMO",
+    "cdc": "K93856",
+    "in-person": "Yes",
+    "commitment-county": "Madera",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "SILVA, LESLIE, WALKER, II",
+    "cdc": "E17874",
+    "in-person": "No",
+    "commitment-county": "San Joaquin,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "SOTO, JOSE",
+    "cdc": "H38006",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "TIRADO, ISMAEL",
+    "cdc": "J35996",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "TROTTER, JAMES, EMITT",
+    "cdc": "J00326",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "TRUONG, KENG, QUAN",
+    "cdc": "AR2701",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "VILLEGAS, ARTURO",
+    "cdc": "P98321",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "WASHINGTON, AARON",
+    "cdc": "B55947",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-12",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "AMEZOLA, MARCO, CARLOS",
+    "cdc": "G10568",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BERNAL, RYAN, SANTOS",
+    "cdc": "J68424",
+    "in-person": "No",
+    "commitment-county": "Monterey,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "BURHOP, TRAVIS, WAYNE",
+    "cdc": "CC9972",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "CARMACK, BENNIE, LEE",
+    "cdc": "D38980",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "CHAMALE, ORLANDO, NERY",
+    "cdc": "V70337",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "CHATMAN, ERIK, SANFORD",
+    "cdc": "H74300",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "CHIPREZ, JESUS",
+    "cdc": "K98551",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "COX, RICHARD, DANIEL",
+    "cdc": "F77876",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Rescission",
+    "result": "Rescind  yr"
+  },
+  {
+    "name": "FLORES, JUAN, MIGUEL",
+    "cdc": "F29346",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "GRAVES, PETER, DALE",
+    "cdc": "P02386",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "GREEN, CEDRIC, TYRONE",
+    "cdc": "K93505",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HEALY, JEFFREY, BURNELL",
+    "cdc": "E96084",
+    "in-person": "Yes",
+    "commitment-county": "Santa Barbara,Solano",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "HENDERSON, ROBERT, DARNELL",
+    "cdc": "V32631",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 9 mo"
+  },
+  {
+    "name": "HESS, THOMAS, RUDOLF",
+    "cdc": "E58148",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HOLLOWAY, LAWRENCE",
+    "cdc": "J48558",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "KALLO, STEVEN, JOSEPH",
+    "cdc": "P42840",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "KIDD, LAMAR",
+    "cdc": "V14152",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "LENNON, VINCENT, CHRISTOPHER",
+    "cdc": "AV9281",
+    "in-person": "No",
+    "commitment-county": "San Bernardino,Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "LOHNES, MICHAEL, FREDERICK",
+    "cdc": "AA1198",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MACIAS, ANTHONY",
+    "cdc": "J99363",
+    "in-person": "No",
+    "commitment-county": "Santa Barbara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "MARTINEZ, ANGELO",
+    "cdc": "C42030",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MARTINEZ, SHAWN, RAYMOND",
+    "cdc": "V01617",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "NEWMAN, ROBERT, RAY",
+    "cdc": "V69541",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "NOLAZCO-LOZA, ANTHONY",
+    "cdc": "BF6505",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "PADILLA, FRANK",
+    "cdc": "BL2150",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "PAREDES, ELENO, LENNY",
+    "cdc": "AU0991",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "PEREZ, RUBEN, LEAL",
+    "cdc": "G16051",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "POTTER, JOHNNY, V",
+    "cdc": "H41108",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "PULLEY, WILLIAM, ROBERT",
+    "cdc": "V12974",
+    "in-person": "No",
+    "commitment-county": "Del Norte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "RAMIREZGOMEZ, JOSE, FRANCISCO",
+    "cdc": "AG5270",
+    "in-person": "No",
+    "commitment-county": "Kings,Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "RODRIGUEZ, ROBERT, VINCENT",
+    "cdc": "BE6367",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "SMITH, MICHAEL, LENIOR",
+    "cdc": "P64019",
+    "in-person": "No",
+    "commitment-county": "Sacramento,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 11 mo"
+  },
+  {
+    "name": "STOCKTON, ROBERT, JOHN, JR",
+    "cdc": "J80992",
+    "in-person": "No",
+    "commitment-county": "Tehama,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "TERRY, PIERRE, MARTEL",
+    "cdc": "AL9689",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "TUFFREE, DANIEL, ALLAN",
+    "cdc": "K45399",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "VALENZUELA, MAURICIO, GONZALES",
+    "cdc": "AV5994",
+    "in-person": "No",
+    "commitment-county": "Kern,Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-13",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "AGUILAR, PAUL, SAMUEL",
+    "cdc": "E65387",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "AGUIRRE, RICHARD",
+    "cdc": "C46743",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "AMBALONG, GILBERT, GARY",
+    "cdc": "P88613",
+    "in-person": "Yes",
+    "commitment-county": "Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "AVERS, STORMY, MOLLISSA",
+    "cdc": "WH7620",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BELL, CHARLES, EDWARD",
+    "cdc": "E93311",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "BOTHUM, JASON, LEE",
+    "cdc": "AZ7294",
+    "in-person": "No",
+    "commitment-county": "Shasta,Butte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Deny 1 yr"
+  },
+  {
+    "name": "CABRERA, ANTHONY",
+    "cdc": "AN4479",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CLAUDE, MICHAEL, KEVIN",
+    "cdc": "V09708",
+    "in-person": "No",
+    "commitment-county": "Orange,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "CUDJO, ARMENIA, LEVI",
+    "cdc": "D87801",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "DAVIS, ADOLFO",
+    "cdc": "AM4554",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "DORADO, NATIVIDAD, CORTEZ",
+    "cdc": "BK3126",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "EMPINADO, LESTER, REYES",
+    "cdc": "H69476",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ERICKSON, JEFFERY, AARON",
+    "cdc": "K66612",
+    "in-person": "No",
+    "commitment-county": "Placer",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "FLANAGAN, SAMUEL, HOUSTON",
+    "cdc": "K21457",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "FLORES, MELANIE, R",
+    "cdc": "WE7178",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "GARCIA, CRISTIAN, CONSTANTI",
+    "cdc": "AU7831",
+    "in-person": "No",
+    "commitment-county": "San Diego,Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GULLEY, RENECHA, MARINA",
+    "cdc": "X21530",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "GUTIERREZ, JESUS",
+    "cdc": "V05130",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HALL, CHRISTOPHER, ANTHONY",
+    "cdc": "G57054",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HELLON, JOSHUA, MOSES",
+    "cdc": "V14536",
+    "in-person": "No",
+    "commitment-county": "Fresno,Butte,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "HERNANDEZ, NELSON",
+    "cdc": "V12691",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "JILES, MARQUIS, DEJON",
+    "cdc": "AD6274",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "KISHOR, CHANDRA",
+    "cdc": "P67145",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "LEE, DRESHAWN, MARKUISE",
+    "cdc": "AK6272",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MANZANO, FRANCISCO",
+    "cdc": "V35364",
+    "in-person": "No",
+    "commitment-county": "Imperial,Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MATHIS, MICHAEL, EDWARD",
+    "cdc": "T83900",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "MCCOY, BRIAN, KEITH",
+    "cdc": "H24263",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MCCOY, KENNETH",
+    "cdc": "AB8059",
+    "in-person": "No",
+    "commitment-county": "Kern,Sacramento,Amador,Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MEACHUM, JOHN, MURPHY",
+    "cdc": "B55236",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Rescission",
+    "result": "Rescind  yr"
+  },
+  {
+    "name": "MEDINA, CYNTHIA",
+    "cdc": "W57710",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MEZA, ARTURO, CALDERONE",
+    "cdc": "J22977",
+    "in-person": "No",
+    "commitment-county": "San Diego,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "OCHOA, FLAVIO, A",
+    "cdc": "T90744",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "OLIVER, GREGORY, PERZEL",
+    "cdc": "T84517",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "PALACIOS, AARON, MARCEL",
+    "cdc": "T90758",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "RAINES-HEWES, DAWN, DIANA",
+    "cdc": "WG2981",
+    "in-person": "No",
+    "commitment-county": "Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "RILEY, DERRICK, NEWSOME",
+    "cdc": "J39102",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROBINSON, TAMARA, LYNETTE",
+    "cdc": "X19148",
+    "in-person": "No",
+    "commitment-county": "Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROBLETO, DANIEL, ALBERT",
+    "cdc": "BF0100",
+    "in-person": "No",
+    "commitment-county": "Colusa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "ROJO, DAVID, GUADALUPE",
+    "cdc": "AB5718",
+    "in-person": "No",
+    "commitment-county": "Sutter",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROMERO, WAYNE",
+    "cdc": "AP4505",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SALGADO, LUIS, ALBERTO",
+    "cdc": "F30160",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "SANTANA, MARTIN, LANDA",
+    "cdc": "T00417",
+    "in-person": "No",
+    "commitment-county": "Del Norte,Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "SCHOLZ, IDEE, LEE",
+    "cdc": "WG3445",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "SHEPHERD, RICHARD, JASON",
+    "cdc": "V83827",
+    "in-person": "Yes",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SHEPPARD, LONZO",
+    "cdc": "K08386",
+    "in-person": "Yes",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SMITH, ISSAC, LAWRENCE",
+    "cdc": "J03517",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Fresno",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "SMITH, LADELL",
+    "cdc": "BJ3797",
+    "in-person": "No",
+    "commitment-county": "Contra Costa",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "TORRES, DANNY, JR.",
+    "cdc": "P02328",
+    "in-person": "No",
+    "commitment-county": "Monterey,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "TUGGLE, ROBERT, ANTHONY",
+    "cdc": "AU4738",
+    "in-person": "No",
+    "commitment-county": "Kern,Merced,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "TUGGLE, STEVEN, RAMON",
+    "cdc": "C38928",
+    "in-person": "No",
+    "commitment-county": "Kern,San Francisco,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "VALLEJO, SOLOMON, NUNO",
+    "cdc": "F85585",
+    "in-person": "No",
+    "commitment-county": "Kern,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "WATSON, SHAWN",
+    "cdc": "K58686",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "WHITE, ROMEL, VALENTINO",
+    "cdc": "P80416",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "WINBURN, ERIK, DEMOND",
+    "cdc": "AF4281",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Contra Costa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 7 yr"
+  },
+  {
+    "name": "YOST, AARON, CLAUDE",
+    "cdc": "D72781",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-17",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "ALVAREZ, ANGEL, JESUS",
+    "cdc": "P81998",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "ARRIAGA, GILBERTO",
+    "cdc": "T12261",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BALDOVINOS, SALVADOR, ELESIA",
+    "cdc": "K40820",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "BARNUM, DAVID, WAYNE",
+    "cdc": "K48529",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "BERNAL, ERIKA",
+    "cdc": "X24031",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BOYD, WILLIAM, ALEXANDER",
+    "cdc": "F78550",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "BROWN, ROWEE, LEE",
+    "cdc": "T60319",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "BROWN, TRAVIS",
+    "cdc": "AS2634",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "CLARK, GLEN",
+    "cdc": "D69204",
+    "in-person": "No",
+    "commitment-county": "Monterey,Butte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "CLIMACO, CARLOS",
+    "cdc": "E98951",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "DRAYER, AARON, JOSEPH",
+    "cdc": "BG7215",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "ESQUIVEL, JOHN, ERIC",
+    "cdc": "K54967",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "FRANCIS, ANTHONY, PAK",
+    "cdc": "V15007",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "FRANCO, ALFREDO",
+    "cdc": "V75835",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GAOA, SENTER, JOHN",
+    "cdc": "BH4702",
+    "in-person": "No",
+    "commitment-county": "Madera",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "GAZZENY, ANDREW",
+    "cdc": "T30217",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Rescission",
+    "result": "Rescind  yr"
+  },
+  {
+    "name": "GONSALES, LUIS",
+    "cdc": "C20160",
+    "in-person": "No",
+    "commitment-county": "Kern,Monterey,Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "GONZALEZ, RAFAEL, RAUL GOMEZ",
+    "cdc": "C56969",
+    "in-person": "No",
+    "commitment-county": "San Mateo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GRAHAM, LARRY",
+    "cdc": "D52253",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "GREEN, GARY",
+    "cdc": "V97229",
+    "in-person": "No",
+    "commitment-county": "Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "GRIGGS, KENNETH",
+    "cdc": "H66272",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "HERNANDEZ, GERONIMO",
+    "cdc": "BH1463",
+    "in-person": "No",
+    "commitment-county": "Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "HEWITT, NOELL, LAURIE",
+    "cdc": "X08030",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "HINZO, DESTANIE",
+    "cdc": "WG7640",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HULL, DOMINIQUE, DUPREE",
+    "cdc": "AP9426",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "JOHNSON, KEVIN, LOUIS, JR.",
+    "cdc": "BK8996",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "JONES, VINCENT, JAMES",
+    "cdc": "BU2980",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "KHAIMCHAYEV, MIKHAIL, YURIVICH",
+    "cdc": "T12868",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "KHRONE, THEODORE",
+    "cdc": "J07404",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Lassen",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "MASCARENAS, TRAVIS, LEE",
+    "cdc": "AD0926",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MATTHEW, KIONNI, LEROY",
+    "cdc": "AW6070",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MENDOZA, ANDRES",
+    "cdc": "AR5601",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "OLIVIER, MAURICE, PIERRE",
+    "cdc": "F83603",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "PARR, MARK, ALLAN",
+    "cdc": "J62545",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "PRIEST, DAVID, LONNIE",
+    "cdc": "D61650",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "RICKETTS, JON, PIERRE DANDRAUX",
+    "cdc": "T30309",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "RIVERA, OSCAR",
+    "cdc": "E22007",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "ROSSEL, DANIEL, JAMES",
+    "cdc": "AM6905",
+    "in-person": "No",
+    "commitment-county": "Kings,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Reconsideration",
+    "result": "Deny 1 yr"
+  },
+  {
+    "name": "SANCHEZ, SHANE, ROSS",
+    "cdc": "F36569",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "SCOTT, BYRON, LEROY",
+    "cdc": "K14735",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "SICAIROS, ALBERT",
+    "cdc": "V04722",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "STOREY, THOMAS, A",
+    "cdc": "P65227",
+    "in-person": "No",
+    "commitment-county": "Orange,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "SUON, KAMSAN",
+    "cdc": "H90299",
+    "in-person": "No",
+    "commitment-county": "Stanislaus",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "TERRY, CHRISTIAN, EUGENE",
+    "cdc": "AN5517",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "THOMPSON, FLOYD, LEON",
+    "cdc": "P99670",
+    "in-person": "No",
+    "commitment-county": "Yuba",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "TRAN, KHANH, QUOC",
+    "cdc": "V00968",
+    "in-person": "No",
+    "commitment-county": "Orange,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "TRAN, PHUC, MINH QUYEN",
+    "cdc": "BM2501",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "TROTTER, DONALD",
+    "cdc": "AR9734",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "TURNER, GREGORY, PATRICK",
+    "cdc": "AN2011",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "VALDEZ, CARLOS",
+    "cdc": "AT2300",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "VALLEJO, FRANCISCO, JAVIER",
+    "cdc": "V10928",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "VASQUEZ, ALEJANDRO",
+    "cdc": "T54304",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "VELAZQUEZ, GENESIS, RAQUEL",
+    "cdc": "WG3345",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "WILLIAMS, GREGG, ALEXANDER",
+    "cdc": "H44094",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "WILLIAMS, KINGSLEY",
+    "cdc": "D96444",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "ZARAGOZA, JAVIER",
+    "cdc": "T96881",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-18",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "ADAM, DEREK, CHANNING",
+    "cdc": "BN4290",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ALBA, ALEJANDRO",
+    "cdc": "BH9512",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ALMIROL, ELIJAH, MATTHEW",
+    "cdc": "AW7719",
+    "in-person": "No",
+    "commitment-county": "Kings,San Luis Obispo",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "AMBURN, DANIEL, LEE",
+    "cdc": "K46481",
+    "in-person": "No",
+    "commitment-county": "Del Norte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ARTEAGA, PETER, MANUEL",
+    "cdc": "P89868",
+    "in-person": "No",
+    "commitment-county": "Stanislaus",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "AYTMAN, TORRIAN, TERRELL",
+    "cdc": "AT5634",
+    "in-person": "No",
+    "commitment-county": "Tulare",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 10 yr"
+  },
+  {
+    "name": "BOTHUM, JASON, LEE",
+    "cdc": "AZ7294",
+    "in-person": "No",
+    "commitment-county": "Shasta,Butte",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Reconsideration",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BOTTOMS, HENRY, THOMAS",
+    "cdc": "F53230",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "BRAGG, VERNON, JAMES",
+    "cdc": "D04720",
+    "in-person": "No",
+    "commitment-county": "Sonoma",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "BRUSITER, STEVEN, TERRELL",
+    "cdc": "J93867",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kings",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "BUTLER, MICHAEL, JAMES",
+    "cdc": "F19929",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Rescission",
+    "result": "Rescind  yr"
+  },
+  {
+    "name": "CABRERA, ROGELIO, MICHAEL, JR.",
+    "cdc": "AU1270",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CARDONA, RENE",
+    "cdc": "E73758",
+    "in-person": "No",
+    "commitment-county": "Santa Clara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "CASTANEDA, LEONARD, JOSEPH",
+    "cdc": "H61225",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "CASTILLO, EDGAR, AGUSTIN",
+    "cdc": "AA5670",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Imperial",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 3 yr"
+  },
+  {
+    "name": "CHAVEZ, ORLANDO",
+    "cdc": "F03410",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "CORTEZ, RAMON",
+    "cdc": "F41050",
+    "in-person": "No",
+    "commitment-county": "San Joaquin",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "DELATORRE, GUILLERMO, JESUS",
+    "cdc": "E29200",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "DOMINGUEZ, JOSEPH, CARLOS",
+    "cdc": "K20661",
+    "in-person": "No",
+    "commitment-county": "Kern",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "ESTRADA, ARTHUR",
+    "cdc": "V26050",
+    "in-person": "No",
+    "commitment-county": "Kings,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "FLEMING, ORVILLE, GENE",
+    "cdc": "AX4472",
+    "in-person": "No",
+    "commitment-county": "Sacramento",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "FLORES, FABIAN, ANTHONY",
+    "cdc": "J30174",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "FOSSELMAN, LORENZO",
+    "cdc": "P67869",
+    "in-person": "No",
+    "commitment-county": "Madera",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "GILBERT, JORGE, DAGOBERTO",
+    "cdc": "BM0213",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Rescission",
+    "result": "Rescind  yr"
+  },
+  {
+    "name": "GUTIERREZ, DORIAN, LEE",
+    "cdc": "V74523",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "HAINES, JUAN, MORENO",
+    "cdc": "K23760",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "HERMOSO, STEVEN, JOSEPH",
+    "cdc": "H65180",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "HERNANDEZ, ELIEZER, APONTE",
+    "cdc": "F55349",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "HOLLISTER, JAMES, BYRON",
+    "cdc": "T02953",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "IBARRA, DANNY, AGUILAR",
+    "cdc": "H12976",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "JENNINGS, THOMAS",
+    "cdc": "AL3271",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "JOE, WARDELL",
+    "cdc": "V42983",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "JOHNSON, ANDRE, TERRELL",
+    "cdc": "K91859",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "JOHNSON, DEXTER",
+    "cdc": "K80716",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 10 yr"
+  },
+  {
+    "name": "LEGASPI, ANDREW",
+    "cdc": "T99586",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MACIAS, JAMES, MICHAEL",
+    "cdc": "K78762",
+    "in-person": "No",
+    "commitment-county": "Ventura",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 6 mo"
+  },
+  {
+    "name": "MALEY, SHAWN, ANTHONY",
+    "cdc": "K10089",
+    "in-person": "No",
+    "commitment-county": "Kern,Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "MARTINEZ, EUSEVIO",
+    "cdc": "C90112",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Kern,Sacramento,Solano",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 3 yr"
+  },
+  {
+    "name": "MERCADO, GILBERT, STEVEN",
+    "cdc": "K98566",
+    "in-person": "No",
+    "commitment-county": "San Bernardino",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 2 yr"
+  },
+  {
+    "name": "MEZA, ROBERT, ANTHONY",
+    "cdc": "H14729",
+    "in-person": "No",
+    "commitment-county": "Del Norte,Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "MIRANDA, RICARDO",
+    "cdc": "T57158",
+    "in-person": "No",
+    "commitment-county": "Orange",
+    "gov-code": "PC 3041.1",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "MUJICA, ESTEBAN",
+    "cdc": "BS1299",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "MUNOZ, FLAVIO, ERNESTO",
+    "cdc": "AY6800",
+    "in-person": "No",
+    "commitment-county": "Riverside",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "NGUYEN, TRI, DUNG",
+    "cdc": "V50412",
+    "in-person": "No",
+    "commitment-county": "Alameda",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "PAIGE, GEORGE, LANIER",
+    "cdc": "C45062",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "PITCHER, DARIN, ALEXANDER",
+    "cdc": "AW3181",
+    "in-person": "No",
+    "commitment-county": "Contra Costa",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "PRAK, SARATH, SAM",
+    "cdc": "AL1655",
+    "in-person": "No",
+    "commitment-county": "Marin,Stanislaus",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 5 yr"
+  },
+  {
+    "name": "SINGSON, RONALD, WILLIAM",
+    "cdc": "H23699",
+    "in-person": "No",
+    "commitment-county": "Santa Barbara",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "TELFOR, STEVEN",
+    "cdc": "J12422",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "PC 3041.2",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Grant"
+  },
+  {
+    "name": "WILLIAMS, OCTAVUS, VASHON",
+    "cdc": "F89367",
+    "in-person": "No",
+    "commitment-county": "San Diego",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Stip 3 yr"
+  },
+  {
+    "name": "WILLIAMSON, ISRAEL, ALEXANDER, II",
+    "cdc": "AX1048",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Waive 1 yr"
+  },
+  {
+    "name": "ZAMORA, CHRISTIAN",
+    "cdc": "P78084",
+    "in-person": "No",
+    "commitment-county": "Los Angeles,Monterey",
+    "gov-code": "",
+    "scheduled-date": "2026-11-19",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Deny 5 yr"
+  },
+  {
+    "name": "ESTRADA, FRANCISCO",
+    "cdc": "K51593",
+    "in-person": "No",
+    "commitment-county": "Los Angeles",
+    "gov-code": "",
+    "scheduled-date": "2026-11-20",
+    "hearing-type": "Subsequent Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
+    "name": "MILLER, ROBERT, WAYNE",
+    "cdc": "V12451",
+    "in-person": "No",
+    "commitment-county": "Stanislaus",
+    "gov-code": "",
+    "scheduled-date": "2026-11-20",
+    "hearing-type": "Initial Suitability Hearing",
+    "result": "Postpone 0 mo"
+  },
+  {
     "name": "OFFENDER NAME",
     "cdc": "CDC#",
     "commitment-county": "COUNTY OF COMMITMENT",
